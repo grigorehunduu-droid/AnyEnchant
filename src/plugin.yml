@@ -1,0 +1,14 @@
+name: AnyEnchant
+version: 1.0.0
+main: winter.anyenchant.AnyEnchant
+api-version: '26.2'
+description: Any enchantment on any item, with special effects.
+commands:
+  cench:
+    description: Put any enchantment on the item in your hand
+    usage: /cench <enchant> [level] | /cench remove <enchant> | /cench gift <player> [force] | /cench reload
+    aliases: [ce]
+permissions:
+  anyenchant.admin:
+    description: Use /cench
+    default: op

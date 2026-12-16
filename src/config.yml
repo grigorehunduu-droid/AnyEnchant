@@ -1,0 +1,47 @@
+# ==========================================================
+#  AnyEnchant - any enchantment on any item.
+#  /cench <enchant> [level]      put it on the item in your hand (owner, any level)
+#  /cench remove <enchant>       take it off
+#  /cench gift <player> [force]  roll the gift chance (force = always give)
+#  /cench reload
+#
+#  Special effects (only on items that normally can't have them):
+#   infinity          food/pearls/blocks/buckets/rockets/totems never run out
+#   riptide           right-click = launch forward (no rain needed)
+#   protection        +1 heart per level while held or worn
+#   blast_protection  right-click = big explosion around you (you are safe)
+#   channeling        your hits call lightning
+#   multishot         throwables fly 3 at once
+#   loyalty           thrown things come back to you
+#   flame             whoever hits you catches fire
+# ==========================================================
+
+# Chance (percent) that "/cench gift <player>" gives a magic item.
+gift-chance: 2.0
+
+# Seconds between uses.
+cooldowns:
+  riptide: 1.5
+  blast_protection: 5
+  channeling: 3
+
+blast:
+  break-blocks: true
+  # explosion power = base + per-level x level  (TNT is 4)
+  base: 2.0
+  per-level: 1.5
+  max: 12.0
+
+# Magic items gifts can give (normal max levels). Format: MATERIAL[xAMOUNT] enchant:level enchant:level
+gift-items:
+  - GOLDEN_APPLE infinity:1
+  - COOKED_BEEF infinity:1
+  - ENDER_PEARL infinity:1
+  - FIREWORK_ROCKET infinity:1
+  - WATER_BUCKET infinity:1
+  - DIAMOND_SWORD riptide:3
+  - STICK protection:4
+  - HEART_OF_THE_SEA blast_protection:4
+  - BLAZE_ROD channeling:1
+  - SNOWBALLx16 multishot:1 loyalty:3
+  - COOKIE flame:1
