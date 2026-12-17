@@ -17,7 +17,7 @@
 # ==========================================================
 
 # Chance (percent) that "/cench gift <player>" gives a magic item.
-gift-chance: 2.0
+gift-chance: 15.0
 
 # Seconds between uses.
 cooldowns:
